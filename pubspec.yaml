@@ -1,7 +1,7 @@
 name: feature_flage_amplitude
 description: "a feature flage for Amplitude"
 version: 0.0.1
-homepage:
+homepage: https://github.com/MohamedElgamal93/Amplitude-Feature-Flag.git
 
 environment:
   sdk: ^3.9.2
